@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-content">
           <div className="footer-logo">
-            <img src="/icons/favicon.svg" alt="Noam Mandelbaum Logo" className="footer-logo-image" />
+            <img src="/favicon/favicon.svg" alt="Noam Mandelbaum Logo" className="footer-logo-image" />
           </div>
           <div className="footer-info">
             <h3 className="footer-name">Noam Mandelbaum</h3>

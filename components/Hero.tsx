@@ -3,13 +3,13 @@ export default function Hero() {
     <section className="hero">
       <div className="container">
         <div className="hero-wrapper">
-          <div className="hero-logo">
-            <img src="/icons/favicon.svg" alt="Logo" className="hero-logo-image" />
-          </div>
           <div className="hero-image-container">
             <div className="hero-image-placeholder">
-              {/* Place your profile image in public/profile.jpg */}
-              <img src="/images/profile.jpg" alt="Noam Mandelbaum" className="hero-image" />
+              {/* Place your profile image in public/profile.png */}
+              <img src="/images/profile.png" alt="Noam Mandelbaum" className="hero-image" />
+            </div>
+            <div className="hero-logo-badge">
+              <img src="/favicon/favicon.svg" alt="Logo" className="hero-logo-image" />
             </div>
           </div>
           <div className="hero-content">
@@ -18,7 +18,7 @@ export default function Hero() {
               <span className="highlight">QA Automation Engineer</span>
             </h2>
             <p className="hero-subtitle">
-              Specializing in test automation, developing advanced QA tools, and ensuring software quality
+              Driven by <strong>empathy</strong> and <strong>creative problem-solving</strong>, ensuring technology serves the <strong>humans</strong> who use it.
             </p>
             <div className="hero-buttons">
               <a href="#projects" className="btn btn-primary">
